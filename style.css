@@ -1,0 +1,101 @@
+/* ===========================
+   GREEN TOP NAV BAR
+=========================== */
+.topbar {
+  width: 100%;
+  background: #0a8f3c;
+  padding: 16px;
+  display: flex;
+  justify-content: flex-end; /* move Insights to the right */
+}
+
+.topbar .insights-btn {
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+/* EMPTY PAGE */
+.page-content {
+  height: 1400px;  /* enough to test scrolling */
+}
+
+
+/* ===========================
+   PERFECT REAL WATER-DROP BUTTON
+=========================== */
+
+.waterdrop-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 70px;
+  height: 70px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: none;
+  padding: 0;
+}
+
+.waterdrop-btn.show {
+  display: block;
+}
+
+.waterdrop-icon {
+  width: 70px;
+  height: 70px;
+  filter: drop-shadow(0px 4px 10px rgba(0,0,0,0.25));
+  transition: transform 0.3s ease;
+}
+
+.waterdrop-btn:hover .waterdrop-icon {
+  transform: scale(1.08);
+}
+
+
+/* ===========================
+   POPUP
+=========================== */
+
+.insights-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-content {
+  background: white;
+  padding: 25px;
+  width: 90%;
+  max-width: 360px;
+  border-radius: 12px;
+  text-align: center;
+  animation: slideDown 0.35s ease-out;
+}
+
+.close-btn {
+  margin-top: 18px;
+  padding: 10px 20px;
+  background: #0a8f3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
